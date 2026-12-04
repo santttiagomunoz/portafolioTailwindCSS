@@ -25,3 +25,16 @@
 |contenedor sideBar|oculto para no ocuparle espacio a la pantalla|**Visible**, ancho fijo de 256px (`w-64`), alto completo (`h-screen`), fondo oscuro (`bg-slate-900`)| md:hidden|
 |logotipo/titulo|texto blanco destacado con padding interno|mantiene su posicion superior|p-6 text-white font-bold text-xl border-b border-slate-800|
 lista de menu lateral|Enlaces apilados verticalmente uno debajo del otro.|Enlaces apilados verticalmente con espacio entre ellos.| flex-col|
+
+
+### reto 6 tabla responsiva
+
+clases y conceptos tailwind
+- `overflow-x-auto` la etiqueta table en moviles se desborda, con la esta clase permite deslizarse sin daniar la vista
+- `divide-y divide-slate-200` separador entre filas y color de linea, va dentro del <tbody>
+- `whitespace-nowrap` evita que el contenido de una celda se rompa en dos lineas al achicar la pantalla
+
+esquema 
+|contenedor|superficie|bordes|espaciado(padding)|comportamiento|tipografia y botones|familia de clases tailwind|
+|---|---|---|---|---|---|---|
+|contenerdor div + la tabla| fondo blanco con sombra|redondeados|padding interno para las celdas|si se desborda scroll con overflow-x-auto|cambio de color al pasar el cursor por una fila|negrilla para los titulos de las columnas y padding para los botones|overflow-x-auto(para el contenedor) whitespace-nowrap(para las celdas) bg-white(para el fondo de la tabla) shadow-lg(para la sombra de tabla) rounded(para las esquinas redondeadas) hover(para el cambio de color en las filas) font-bold(para los titulos) | 
